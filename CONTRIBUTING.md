@@ -4,6 +4,10 @@ Thank you for your interest in contributing to StellarStream! This guide will he
 
 Check out the [FAQ.md](FAQ.md) for common contributor questions and troubleshooting tips.
 
+## Architecture Decision Records
+
+- [ADR-0002: Soroban Contract Integration Approach](docs/adr/0002-soroban-integration.md) — server-side vs. client-side signing, the `SERVER_PRIVATE_KEY` pattern, and the hybrid create/claim flow.
+
 ## Development Setup
 
 1. Clone the repository
